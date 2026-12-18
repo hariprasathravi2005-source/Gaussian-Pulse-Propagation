@@ -63,7 +63,7 @@ Place and connect the following components:
 ## Analysis
 <img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/0d3d8374-d76e-4aa6-9517-24f787b76f63" />
 <img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/16eb7044-6c78-4084-8902-48641faa6b2a" />
-
+ 
 
 #  Results to Record
 <img width="1448" height="1015" alt="Screenshot 2026-02-05 113211" src="https://github.com/user-attachments/assets/5a7b450e-e6d6-4efc-8c33-791775fdfa8c" />
